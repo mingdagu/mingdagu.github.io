@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  ::selection {
+    background-color: #efe8d8; /* gold-faint */
+    color: #16243d; /* navy */
+  }
+
+  body {
+    text-rendering: optimizeLegibility;
+  }
+}
+
+@layer components {
+  /* Small uppercase section label, e.g. "02 — Core Competencies" */
+  .eyebrow {
+    @apply text-xs font-medium uppercase tracking-caps text-gold;
+  }
+}
